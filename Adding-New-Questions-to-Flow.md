@@ -2,6 +2,7 @@ Difficulty Level: Medium
 
 Time Required: 1-2 hours
 
+Note: The clockface and app can be modified by anyone. However if you are also using the budslab backend, please contact a member of the budslab team so that they can update the backend as well. Back-end updates only take 10min, so it's no problem :)
 
 ## 1. Create new .gui file
 
@@ -159,7 +160,7 @@ Open `settings>index.js` and find lines
 
 Add a further setting with the value related to the function set earlier.
 
-## 7.0 Edit Lambda Function to allow for new inputs to be mapped
+## 7.0 Edit Lambda Function `lambda_handler > test.py`
 Note: This can only be done by Budslab members that have access to the budslab AWS backend
 
 Add mapping lines, for example
