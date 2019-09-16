@@ -160,11 +160,11 @@ Open `settings>index.js` and find lines
 Add a further setting with the value related to the function set earlier.
 
 ## 7.0 Edit Lambda Function to allow for new inputs to be mapped
-Note: This can only be done by Budslab members that have access to the budslab backend
+Note: This can only be done by Budslab members that have access to the budslab AWS backend
 
 Add mapping lines, for example
 
-```
+```python
         if 'mood' in bodyData:
             if bodyData['mood'] == 'neutral':
                 fields.update({'mood': 10})
