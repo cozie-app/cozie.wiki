@@ -1,3 +1,7 @@
+Difficulty Level: Medium
+Time Required: 1-2 hours
+
+
 ## 1. Create new .gui file
 
 in `resources>views`, create a new .gui file (you can just duplicate an existing one and use it as a template)
