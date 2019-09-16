@@ -69,8 +69,13 @@ const happySad = document.getElementById("happy-sad");
 const thankyou = document.getElementById("thankyou");
 const clockblock = document.getElementById("clockblock");
 ```
+Add a line to import your svg based on the id you set when creating your .gui file
 
-Add an additional line to import your svg based on the id you set when creating your .gui file
+Afterwards append this to the subsequent line
+```js
+//Useed to set all views to none when switching between screens
+const allViews = [clockface, indoorOutdoor, inOffice, warmCold, brightDim, loudQuiet, happySad, clothing, thankyou, clockblock]
+```
 
 4. Import Buttons
 
@@ -98,3 +103,53 @@ function showMood(){
 }
 ```
 
+6. Add buttons to buttons object
+
+Find lines
+
+```js
+let buttons = [{
+    value: 'comfy',
+    obj: comfy,
+    attribute: 'comfort',
+  }, {
+    value: 'notComfy',
+    obj: notComfy,
+    attribute: 'comfort',
+  }, {
+'''
+
+and add the new buttons to this Object
+
+## Allow for selection in Settings
+
+Open `settings>index.js` and find lines
+```
+<Section>
+        <Select
+          label={`Select Questions`}
+          multiple
+          settingsKey="flow_index"
+          options={[
+            {
+              name: "Thermal",
+              value: "showThermal",
+              subLabel: "Prefer Warmer, Prefer Cooler, Comfy",
+              img: thermal
+            },
+            {
+              name: "Light",
+              value: "showLight",
+              subLabel: "Prefer Brighter, Prefer Dimmer, Comfy",
+              img: light
+            },
+            {
+              name: "Noise",
+              value: "showNoise",
+              subLabel: "Prefer Louder, Prefer Quieter, Comfy",
+              img: noise
+            },
+            {
+````
+
+Add a further setting with the value related to the function set earlier.
