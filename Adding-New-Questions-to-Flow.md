@@ -117,7 +117,7 @@ let buttons = [{
     obj: notComfy,
     attribute: 'comfort',
   }, {
-'''
+```
 
 and add the new buttons to this Object
 
