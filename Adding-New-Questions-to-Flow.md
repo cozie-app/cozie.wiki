@@ -16,8 +16,23 @@ Create your custom icons using an editor of your choice. The icons must be saved
 The icons are imported using `<set href="image" attributeName="href" to="images/icons/prefer_dimmer.png"/>` for example
 
 
-## Link to 
+## Link to `index.gui`
 
+open both `index.gui`, and `index~300x300.gui`, and add the line
 
+`<link rel="import" href="views/nameOfYourFile.gui" />`
+
+## Add Small Icons
+
+For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circle code. It should look something like this for the ionic:
+
+```
+    <circle id="small-clothing" cx="245" cy="240" r="6" fill="#61C3FF" opacity="0.2" />
+    <image id="image" x="240" y="235" width="10" height="10" href="images/icons/light_clothes.png" load="sync" />
+```
+
+Make sure that you shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
+
+## Link to code
 
 
