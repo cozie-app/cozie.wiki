@@ -1,4 +1,4 @@
-## Create new .gui file
+## 1. Create new .gui file
 
 in `resources>views`, create a new .gui file (you can just duplicate an existing one and use it as a template)
 
@@ -9,7 +9,7 @@ I have already created templates for the buttons which can be found in `resource
 You can simply import one of these templates using the `<use>` command. Be sure to change the id's of the button, you will need this later . Afterwards use `<set>` to change the colour, icons, text etc.
 
 
-## Design the icons
+## 2. Design the icons
 
 Create your custom icons using an editor of your choice. The icons must be saved as png's for now. We still haven't got SVG's working correctly for some odd reason.
 
@@ -22,7 +22,7 @@ open both `index.gui`, and `index~300x300.gui`, and add the line
 
 `<link rel="import" href="views/nameOfYourFile.gui" />`
 
-## Add Small Icons
+## 3. Add Small Icons
 
 For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circle code. It should look something like this for the ionic:
 
@@ -33,13 +33,13 @@ For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circ
 
 Make sure that you shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
 
-## Link to code `app>index.js`
-1. Add function to flow
+## 4. Link to code `app>index.js`
+### 4.1 Add function to flow
 Find the line `const allFlows = [showThermal, showLight, showNoise, showIndoor, showInOffice, showMood ]`, should be around line145.
 
 Add show*nameOfYourFlow* to this array
 
-2. Add small Icons
+### 4.2 Add small Icons
 
 Find the line 
 ```
@@ -53,7 +53,7 @@ const smallIcons = [document.getElementById("small-thermal"),
 
 Add the id of the `<circle>` that you created in the Small Icon Step above
 
-3. Import new GUI
+## 4.3. Import new GUI
 
 Find the lines
 ```js
@@ -77,7 +77,7 @@ Afterwards append this to the subsequent line
 const allViews = [clockface, indoorOutdoor, inOffice, warmCold, brightDim, loudQuiet, happySad, clothing, thankyou, clockblock]
 ```
 
-4. Import Buttons
+## 4.4 Import Buttons
 
 Below that, import your buttons, it should look like this 
 
@@ -90,7 +90,7 @@ const prefer_quiet = document.getElementById("prefer_quiet");
 ```
  The id's are what you set when you used the `<use>` command when creating your .gui file
 
-5. Create a function that displays this view.
+## 4.5. Create a function that displays this view.
 
 It should have the same name that you set in step 1
 
@@ -103,7 +103,7 @@ function showMood(){
 }
 ```
 
-6. Add buttons to buttons object
+## 4.6. Add buttons to buttons object
 
 Find lines
 
@@ -121,7 +121,7 @@ let buttons = [{
 
 and add the new buttons to this Object
 
-## Allow for selection in Settings
+## 5. Allow for selection in Settings
 
 Open `settings>index.js` and find lines
 ```
