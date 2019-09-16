@@ -16,13 +16,13 @@ Create your custom icons using an editor of your choice. The icons must be saved
 The icons are imported using `<set href="image" attributeName="href" to="images/icons/prefer_dimmer.png"/>` for example
 
 
-## Link to `index.gui`
+## 3. Link to `index.gui`
 
 open both `index.gui`, and `index~300x300.gui`, and add the line
 
 `<link rel="import" href="views/nameOfYourFile.gui" />`
 
-## 3. Add Small Icons
+## 4. Add Small Icons
 
 For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circle code. It should look something like this for the ionic:
 
@@ -33,13 +33,13 @@ For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circ
 
 Make sure that you shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
 
-## 4. Link to code `app>index.js`
-### 4.1 Add function to flow
+## 5. Link to code `app>index.js`
+### 5.1 Add function to flow
 Find the line `const allFlows = [showThermal, showLight, showNoise, showIndoor, showInOffice, showMood ]`, should be around line145.
 
 Add show*nameOfYourFlow* to this array
 
-### 4.2 Add small Icons
+### 5.2 Add small Icons
 
 Find the line 
 ```
@@ -51,9 +51,9 @@ const smallIcons = [document.getElementById("small-thermal"),
                     document.getElementById("small-mood")]
 ```
 
-Add the id of the `<circle>` that you created in the Small Icon Step above
+Add the id of the `<circle>` that you created in the Small Icon Step, in step 4
 
-## 4.3. Import new GUI
+## 5.3. Import new GUI
 
 Find the lines
 ```js
@@ -69,7 +69,7 @@ const happySad = document.getElementById("happy-sad");
 const thankyou = document.getElementById("thankyou");
 const clockblock = document.getElementById("clockblock");
 ```
-Add a line to import your svg based on the id you set when creating your .gui file
+Add a line to import your svg based on the id you set when creating your .gui file, step 1
 
 Afterwards append this to the subsequent line
 ```js
@@ -77,7 +77,7 @@ Afterwards append this to the subsequent line
 const allViews = [clockface, indoorOutdoor, inOffice, warmCold, brightDim, loudQuiet, happySad, clothing, thankyou, clockblock]
 ```
 
-## 4.4 Import Buttons
+## 5.4 Import Buttons
 
 Below that, import your buttons, it should look like this 
 
@@ -88,11 +88,11 @@ const prefer_loud = document.getElementById("prefer_loud");
 const prefer_quiet = document.getElementById("prefer_quiet");
 
 ```
- The id's are what you set when you used the `<use>` command when creating your .gui file
+ The id's are what you set when you used the `<use>` command when creating your .gui file in step 1
 
-## 4.5. Create a function that displays this view.
+## 5.5. Create a function that displays this view.
 
-It should have the same name that you set in step 1
+It should have the same name that you set in step 5.1
 
 And it should look like this
 ```js
@@ -103,7 +103,7 @@ function showMood(){
 }
 ```
 
-## 4.6. Add buttons to buttons object
+## 5.6. Add buttons to buttons object
 
 Find lines
 
@@ -121,7 +121,7 @@ let buttons = [{
 
 and add the new buttons to this Object
 
-## 5. Allow for selection in Settings
+## 6. Allow for selection in Settings
 
 Open `settings>index.js` and find lines
 ```
