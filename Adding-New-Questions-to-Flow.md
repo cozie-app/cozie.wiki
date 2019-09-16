@@ -6,7 +6,7 @@ Change the `<svg id = "choose your custom id"` in the top line. You will use thi
 
 I have already created templates for the buttons which can be found in `resources>components`. This can be used to support the design of your screen
 
-You can simply import one of these templates using the `<use>` command. Afterwards use `<set>` to change the colour, icons, text etc.
+You can simply import one of these templates using the `<use>` command. Be sure to change the id's of the button, you will need this later . Afterwards use `<set>` to change the colour, icons, text etc.
 
 
 ## Design the icons
@@ -33,6 +33,68 @@ For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circ
 
 Make sure that you shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
 
-## Link to code
+## Link to code `app>index.js`
+1. Add function to flow
+Find the line `const allFlows = [showThermal, showLight, showNoise, showIndoor, showInOffice, showMood ]`, should be around line145.
 
+Add show*nameOfYourFlow* to this array
+
+2. Add small Icons
+
+Find the line 
+```
+const smallIcons = [document.getElementById("small-thermal"), 
+                    document.getElementById("small-light"), 
+                    document.getElementById("small-noise"),
+                    document.getElementById("small-indoor"),
+                    document.getElementById("small-office"),
+                    document.getElementById("small-mood")]
+```
+
+Add the id of the `<circle>` that you created in the Small Icon Step above
+
+3. Import new GUI
+
+Find the lines
+```js
+//Flow GUIs
+const clockface = document.getElementById("clockface");
+const indoorOutdoor = document.getElementById("indoor-outdoor");
+const inOffice = document.getElementById("inoffice");
+const warmCold = document.getElementById("warm-cold");
+const brightDim = document.getElementById("bright-dim");
+const loudQuiet = document.getElementById("loud-quiet");
+const happySad = document.getElementById("happy-sad");
+//Clock manipulation guis
+const thankyou = document.getElementById("thankyou");
+const clockblock = document.getElementById("clockblock");
+```
+
+Add an additional line to import your svg based on the id you set when creating your .gui file
+
+4. Import Buttons
+
+Below that, import your buttons, it should look like this 
+
+```js
+// buttons
+const light_comfy = document.getElementById('light_comfy')
+const prefer_loud = document.getElementById("prefer_loud");
+const prefer_quiet = document.getElementById("prefer_quiet");
+
+```
+ The id's are what you set when you used the `<use>` command when creating your .gui file
+
+5. Create a function that displays this view.
+
+It should have the same name that you set in step 1
+
+And it should look like this
+```js
+function showMood(){
+  allViews.map(v => v.style.display = "none") // set all other view to none
+  happySad.style.display = "inline" // display your view
+  currentView++ // itterate to what the current view is to move up the flow array
+}
+```
 
