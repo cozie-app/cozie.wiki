@@ -13,7 +13,7 @@
 
 ## Recruiting Participants
 
-- Participants where recruited using this google form 
+- Participants where recruited using this google form. This was done through word of mouth using student researchers, interns, and classes that Clayton runs. You could also walk around the SDE4 in theory and recruit people
 https://docs.google.com/forms/d/1IACLI7MJnE_Rr-m3tlXFH9VhF-vwVuW8wI7lgvXsLow/edit?ts=5da97988
 
 - Participants where then selected, and a confirmation form was sent to confirm their recruitment
@@ -37,12 +37,29 @@ PJ: Whatsapp: +41789444221
 PJ: Call: 8104 1242
 Yi Ting Whatsapp/Text: 8876 8965
 Please carefully read the following documentation, which contains information about the experiment, and what apps to download before the onboarding. 
+https://docs.google.com/document/d/1-x4oqS7GzFcfeqGDHe4McRBfb7pyhle_grSEpIXS4Ig/edit
 See the FAQ below, and if you have further questions, feel free to ask them via email.
 Kind Regards
 PJ and Yi Ting
 ```
 
-- Particpants often needed to be chased up to sign the second form 
+- Participants often needed to be chased via text message as they don't seem to check their emails.
+
+- Once 15 had signed up, 15 telegram groups where created including the participant, Yi Ting and PJ. A global telegram group was also created which includes all the participants. Communication from this moment onwards was conducted via telegram. Email seems to be ineffective in this day and age with regard to participant communication. 
+
+- The following message was sent to the main group
+```
+Hi All. You have registered for the experiments starting next week. This global group will be used to send various information that you will need via your cellphone. To avoid spamming the group, I will also create individual groups labeled “creshXX”. Please use the individual groups to report problems, or issues, or if you have any further questions.
+Important note when installing apps. When prompted, please allow permissions to location, Bluetooth and background modes.
+Specifically for iOS users: Please update to iOS13 and ensure that you have the latest Fitbit app.
+This will save us a lot of time
+[Photo of directions to the building materials lab https://drive.google.com/file/d/1RPsiX488LTwvggw_itlJP1I0ckrx8BWX/view?usp=sharing]
+Here is a map of the directions to the Building Materials Lab where you will be doing the onboarding
+eyJhbGciOiJSUzI1NiJ9.eyJpYXQ6IjoxNTUyMzk2NDk1LCJqdGkiOiI2NDU4OGM5Zi1lYTA4LTQ5NGMtYjgwMi04N2ZmNzcyNjg3YzAiLCJzY29wZXMiOiJ2Mi1lYWY2ODc3OC05ZGEzLTRhNWUtYWQ4NC05ZDUwNDNhMDQ4YWYtcHVibGlzaGVkOnIiLCJzdWIiOiJ2Mi1lYWY2ODc3OC05ZGEzLTRhNWUtYWQ4NC05ZDUwNDNhMDQ4YWYifQ.lWGDm-gZda54YItEtzZEuxv8vVy24FfRBzY25sWyqPtA3J3vBFCTz1E-8bam1-WAR2MEkGRRNCfyV1ZQ1NHU3i2mDDLi2NcogGm3ESO1kcXmwj-LiyWUHN3e0IZji0CRCtHHIS6Z4uavQPGpNXzOFq2yX40KoGQuvupHxqFarCb4XGpYiiws3H08cIIaoC70dKNCGthnWajBvXjhENXSG4QzoUutj8TV3OEaohFx2xfS_i7jBYxnauhB86GduVNkCjvXwM5bhknrf6OgFrHMXhaaf2nk82GSElM8y0nGQ2Y7G9KqhCyU2_8ifzeqqno8gvWQiedGLm0uTpL0bZMeNg
+Ignore that key for now, you will need it during the onboarding if you are an android user
+Most importantly for now. Make sure that you have read the participant instructions if you haven't done so yet https://docs.google.com/document/d/1-x4oqS7GzFcfeqGDHe4McRBfb7pyhle_grSEpIXS4Ig/edit
+
+```
 
 # Day Before Onboarding
 
