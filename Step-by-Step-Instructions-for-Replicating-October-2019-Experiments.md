@@ -16,7 +16,7 @@
 - Participants where recruited using this google form. This was done through word of mouth using student researchers, interns, and classes that Clayton runs. You could also walk around the SDE4 in theory and recruit people
 https://docs.google.com/forms/d/1IACLI7MJnE_Rr-m3tlXFH9VhF-vwVuW8wI7lgvXsLow/edit?ts=5da97988
 
-- Participants where then selected, and a confirmation form was sent to confirm their recruitment
+- Participants where then selected, and a confirmation form was sent to confirm their recruitment where they can also select their onboarding day
 https://docs.google.com/forms/u/3/d/1xGPM82kfTTMUdDhS6bBvILKH__-B36yGgHR44sjCA58/edit?usp=drive_web
 
 The following email was drafted 
@@ -61,15 +61,24 @@ Most importantly for now. Make sure that you have read the participant instructi
 
 ```
 
-# Day Before Onboarding
+
+## Day Before Onboarding
 
 - Check that all fitbits and mbients are fully charged
+- Print 15 copies of the IRB/Consent Form
+- Print 3 copies of the software installation sheet https://docs.google.com/document/d/1qR1KQnW4x6X-6v5I9j38Bpsa7GqHzheBEO6tLF3pwmA/edit
+- Print 3 copies of the participant instructions https://docs.google.com/document/d/1-x4oqS7GzFcfeqGDHe4McRBfb7pyhle_grSEpIXS4Ig/edit
+- print 1 copy of the onboarding checklist as a reference https://docs.google.com/document/d/19OTwJ9c9O3c_s0ysH2x9xfDqaSDS-eI4/edit?dls=true
+- print 1 copy of the checklist https://docs.google.com/spreadsheets/d/1KkVS78SjFPVSk1az89LRtwhUKyj5_S7mfX1hqMVIEnM/edit#gid=1386834576
 
 
-# Onboarding
+
+## Onboarding Day
 * Time taken per onboard: 30min to 1 hour
-
 Note: Do not onboard more than 3 participants at a time. The most time efficient strategy is to onboard in groups of 2-3 with 45min in between groups
+
+Participants are onboarded in the following order
+1. They are given this sheet 
 
 
 # Additional Sensor Integration
