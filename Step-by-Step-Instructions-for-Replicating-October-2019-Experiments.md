@@ -61,6 +61,7 @@ Most importantly for now. Make sure that you have read the participant instructi
 
 ```
 
+- Create dashboards for all participants like this https://heavy-ca0b68b3.influxcloud.net/sources/0/dashboards/16?lower=now%28%29%20-%201h
 
 ## Day Before Onboarding
 
@@ -70,15 +71,20 @@ Most importantly for now. Make sure that you have read the participant instructi
 - Print 3 copies of the participant instructions https://docs.google.com/document/d/1-x4oqS7GzFcfeqGDHe4McRBfb7pyhle_grSEpIXS4Ig/edit
 - print 1 copy of the onboarding checklist as a reference https://docs.google.com/document/d/19OTwJ9c9O3c_s0ysH2x9xfDqaSDS-eI4/edit?dls=true
 - print 1 copy of the checklist https://docs.google.com/spreadsheets/d/1KkVS78SjFPVSk1az89LRtwhUKyj5_S7mfX1hqMVIEnM/edit#gid=1386834576
-
+- Keep the fitbits powered off
 
 
 ## Onboarding Day
-* Time taken per onboard: 30min to 1 hour
+* Time taken per onboard: 30min to 1 hour.
+
 Note: Do not onboard more than 3 participants at a time. The most time efficient strategy is to onboard in groups of 2-3 with 45min in between groups
 
 Participants are onboarded in the following order
-1. They are given this sheet 
+1. They are given the app download sheet to download the apps. Be sure to let them know that they must allow access to all phone services (bluetooth, location, background use)
+2. First set up Yak/Steerpath app. Check that the data is flowing into Influx dashboard. Also check if the data flows when the app is running in the background
+3. Go to settings and ensure that Yak and Fitbit are not being battery optimised (Android) and allowed to run in background (iOS). Set iOS phone to never lock
+4. Tell participants to read the participant instruction form while you set up the fitbits for them. Open the fitbit app, login to the buidslab account, power on the fitbit, try sync to refresh. If you have 3 participants you will have to get them to do this themselves. Sometimes the fitbit will fail to find the device. In which case I recommend the debugging steps below
+5. 
 
 
 # Additional Sensor Integration
@@ -93,19 +99,6 @@ We recommend using a flexible polymer for the case, and a hard PLA polymer for t
 ### Configuring
 
 We recommend configuring the metatracker with the metabase app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo
-
-### Pros and Cons
-Pros: Reliable when used via the cellphone. The battery lasted about a month when logging just temperature data at 1min intervals
-
-Cons: Very buggy when attempting to automate the data collection and synchronisation. 
-
-## Budslab Strapack
-
-Coming Soon - A custom watch strap for fitbit with integrated environmental sensors
-
-# Additional Localisation Service Integration
-
-Fitbit comes with its own GPS. It is however too weak to work effectively indoors. High-quality indoor localisation was a requirement for us in order to map feedback to specific rooms, on specific floors. Steerpath was the chosen solution.
 
 
 
