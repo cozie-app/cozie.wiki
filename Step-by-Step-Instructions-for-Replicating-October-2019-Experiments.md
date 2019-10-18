@@ -108,7 +108,8 @@ Participants are onboarded in the following order
 2. If they pass, get the gift vouchers, and tell them to fill out the end of experiment survey https://docs.google.com/forms/d/1yXM2svdeKDs9lhN56LTg5fafDhxZlfEhYzb_c6WyxkE/edit
 3. While they are filling out the survey, download the mbient data, double check `mbientInventory.csv` https://github.com/buds-lab/mbient-sensors/tree/master/metabase/processing and then push the data to influx using `writeInflux.py`
 4. Check the battery of the mbient, and put it to charge
-5. Get the user to sign the participation acknowlgement survey 
+5. Get the user to sign the completion survey https://docs.google.com/document/d/1Z6Y7JQ9J9qFwv_kGEUBc2K-p-xo-oLbU/edit?dls=true
+6. Get the user to sign that they have recieved the $100 Voucher https://docs.google.com/document/d/1Z6Y7JQ9J9qFwv_kGEUBc2K-p-xo-oLbU/edit?dls=true
 
 
 
