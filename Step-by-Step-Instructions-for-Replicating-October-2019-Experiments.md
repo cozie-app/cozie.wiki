@@ -158,13 +158,45 @@ It is important to check that the mbientInventory.csv in the repo is up to date 
 
 Cost: Approximately 6000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories 8500 sqm floor area). This cost includes the beacons and the Steerpath backend.
 
+The beacons were manually deployed by PJ. It took approximately one week to deploy all 100 beacons. 
+
 We then developed an iPhone and Android application known as Yak, which interfaces with the beacons and submits location data to our cloud database. This location data is then merged with the cozie data via the timestamp, and anonymous user-id
 https://github.com/buds-lab/Yak
 
+The application is still in an Alpha stage and has the following issues
+* It does not work in the back end when the screen is turned off
+* On iOS there has been no responsive design so it looks terrible on any device that is not iPhone 6
+* On Android the app has not been designed from scratch, so it is just a modification of the existing Steerpath App. There is a multi-stage onboarding process which could be made to be more efficient
 
-## Part
+## Installing Yak
 
+### iOS
+As Yak is an Alpha stage app, it can be deployed using Test Flight (it's like an app store for apps that are in development). In order to use this, you need an apple developers licence (costs about $150SG), and an apple computer. Through xcode, you can push the application to App Store Connect, which then needs to be reviewed by Apple (can take 2 days). Once you pass the review, the app can be installed via a link.
 
+### Android
+Yak is available on the google play store for download. 
+
+## Changes to the API key for iOS
+
+If the API key for steerpath changes, then the following line in the code needs to be changed 
+
+https://github.com/buds-lab/Yak/blob/97cccc67c426f1b3b1d28990b58e83bba03b0e6d/IOS/SwiftExamples/SwiftExamples/ViewControllers/PositionViewController.swift#L63
+
+Once this is changed, the code needs to be recompiled, and pushed to the App Store Connect.
+
+# senSING sensors
+
+## Installation
+
+The sensors where manually installed by PJ, Tapeesh and Matias. It took three days to install all the sensors
+
+The buddy backend has a script that queries the senSING API and dumps the data to our influx DB. https://github.com/buds-lab/buddy-backend/tree/master/sensors/sensing
+
+This script runs on the buddy-backend server `ssh -i "influxDB_dataInjection.pem" ubuntu@ec2-54-169-153-174.ap-southeast-1.compute.amazonaws.com`. You will need the .pem file which Matias has
+
+## Adding new sensors
+
+If new sensors are added, then the backend script on the server needs to be modified to accomodate for these sensors. Please modify `sensingInventory.csv`
 
 
 
