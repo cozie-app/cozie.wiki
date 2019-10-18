@@ -4,6 +4,22 @@
 * Date: October 2019
 * Experiment Length: 2 weeks per participant. 2 rounds. 1 month overall
 
+## Information About this Guide:
+You will need access to the cresh experiments google folder on google drive https://drive.google.com/drive/u/3/folders/10b5dOyOM6XWmEgC7CQ9_8zkRJ9pEk5bT
+
+You will need access to the following budslab repos
+* Fitbit Hotorcold App (the cozie repo): https://github.com/buds-lab/fitbit-hotorcold-app
+* Yak: https://github.com/buds-lab/Yak
+* mbient: https://github.com/buds-lab/mbient-sensors
+* telegram-bot: https://github.com/buds-lab/telegram-bot
+* cresh-data-crunch: https://github.com/buds-lab/cresh-data-crunch
+
+You will not need access to these repos for this guide, but are included in the experiment
+* cozie-gateway (API and Lambda functions for cozie): https://github.com/buds-lab/cozie-gateway
+* buddy-backend (senSING data gatherer): https://github.com/buds-lab/buddy-backend
+
+
+# Fitbit - Cozie
 
 ## Setting up fitbits
 
@@ -100,6 +116,10 @@ Participants are onboarded in the following order
 10. Check that the mbient is logging data
 
 ## During Experiment
+Every morning PJ would check the senSING dashboard to ensure that sensors where not unplugged or damaged https://heavy-ca0b68b3.influxcloud.net/sources/0/dashboards/20?lower=now%28%29%20-%202d
+
+Aside from that, I would deal with adhoc questions from the participants.
+
 
 
 ## Offboarding
@@ -113,8 +133,7 @@ Participants are onboarded in the following order
 
 
 
-
-# Additional Sensor Integration
+# Mbient Sensor Integration
 
 ## Mbient Labs MetaTracker
 We integrated an [mbient lab](https://mbientlab.com/) metatracker into the watch strap through a custom 3d printed case. 
@@ -125,18 +144,25 @@ We recommend using a flexible polymer for the case, and a hard PLA polymer for t
 
 ### Configuring
 
-We recommend configuring the metatracker with the metabase app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo
+The metatracker was configured with the metabase app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo https://github.com/buds-lab/mbient-sensors/tree/master/metabase/processing
+
+It is important to check that the mbientInventory.csv in the repo is up to date with the latest experimental participants
 
 
 
-## Steerpath
+# Steerpath
+
  We used [Steerpath](https://steerpath.com/) for indoor positioning. 
+
+## Set Up
 
 Cost: Approximately 6000€ to for a approximately 100 bluetooth beacons which was sufficient to map the SDE4 building (6 stories 8500 sqm floor area). This cost includes the beacons and the Steerpath backend.
 
 We then developed an iPhone and Android application known as Yak, which interfaces with the beacons and submits location data to our cloud database. This location data is then merged with the cozie data via the timestamp, and anonymous user-id
+https://github.com/buds-lab/Yak
 
 
+## Part
 
 
 
