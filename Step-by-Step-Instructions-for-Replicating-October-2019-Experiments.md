@@ -81,10 +81,36 @@ Note: Do not onboard more than 3 participants at a time. The most time efficient
 
 Participants are onboarded in the following order
 1. They are given the app download sheet to download the apps. Be sure to let them know that they must allow access to all phone services (bluetooth, location, background use)
-2. First set up Yak/Steerpath app. Check that the data is flowing into Influx dashboard. Also check if the data flows when the app is running in the background
+2. First set up Yak/Steerpath app. Check that the data is flowing into Influx dashboard. Also check if the data flows when the app is running in the background. Inform the participant that Yak only works in the foreground. Meaning that if the screen is locked then no data is being collected. Also inform android users that they need to see the `y` in the top left hand corner of the screen which should appear every 10 seconds.
 3. Go to settings and ensure that Yak and Fitbit are not being battery optimised (Android) and allowed to run in background (iOS). Set iOS phone to never lock
 4. Tell participants to read the participant instruction form while you set up the fitbits for them. Open the fitbit app, login to the buidslab account, power on the fitbit, try sync to refresh. If you have 3 participants you will have to get them to do this themselves. Sometimes the fitbit will fail to find the device. In which case I recommend the debugging steps below
-5. 
+5. Ask the participant to log a data point and let them know that the comfy button on the top is also a button. Tell them to give the data based on their own feelings, for example if someones talking quietly in the background and it's annoying you, click prefer quieter. Check if this comes into influx (will take about 20 seconds). Use this moment to explain that the `q` at the bottom left corner means that the data is stuck in the watch and needs to be synced to the phone. Also explain how the data merges with steerpath data to create an SDE4 data point. 
+5. Tell the the user to find the bot `cresh alerts` and push or type `/start`. This will kill the bot, unfortunately. You will need to 
+* ssh into the bot `ssh -i "influxDB_dataInjection.pem" ubuntu@ec2-54-169-153-174.ap-southeast-1.compute.amazonaws.com`, 
+* `cd` to the `telegram bot` folder
+* Go to https://api.telegram.org/bot937765244:AAFgithJzjk-M1ouKmE6z5T15znJSq47jB0/getUpdates?offset=0 and find the `user_id` not the `message id`
+* `nano chat_ids.csv` to modify and input the `chat_id` with the corresponding cresh
+* Restart the dead bot with python3.7 cron-telegram-bot.py
+* push `ctr + a + d` to exit
+* tell the user to text their cresh id to the bot, eg `cresh11`. They should get a message in about 30 seconds with their status update.
+6.  Check the Yak data. Is it still coming in, in the background. If not, sort it out. If its not possible, then the user must have the yak app on when logging data
+7. Tell the participant to read and sign the IRB form if they agree to it
+8. Tell the participant to fill out the onboarding survey https://docs.google.com/forms/u/3/d/1oJUkF2gtUiTpYb4JMP5EkZKItjLCDhVNn1yVIfw8XQc/edit?usp=drive_web
+9. Check the checklist https://docs.google.com/spreadsheets/d/1KkVS78SjFPVSk1az89LRtwhUKyj5_S7mfX1hqMVIEnM/edit#gid=1386834576
+10. Check that the mbient is logging data
+
+## During Experiment
+
+
+## Offboarding
+
+1. Check the data using the `user_progress.py` script https://github.com/buds-lab/cresh-data-crunch/tree/master/userStatus
+2. If they pass, get the gift vouchers, and tell them to fill out the end of experiment survey https://docs.google.com/forms/d/1yXM2svdeKDs9lhN56LTg5fafDhxZlfEhYzb_c6WyxkE/edit
+3. While they are filling out the survey, download the mbient data, double check `mbientInventory.csv` https://github.com/buds-lab/mbient-sensors/tree/master/metabase/processing and then push the data to influx using `writeInflux.py`
+4. Check the battery of the mbient, and put it to charge
+5. Get the user to sign the participation acknowlgement survey 
+
+
 
 
 # Additional Sensor Integration
