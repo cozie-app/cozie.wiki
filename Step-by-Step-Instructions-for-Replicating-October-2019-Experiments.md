@@ -25,7 +25,9 @@ You will not need access to these repos for this guide, but are included in the 
 
 - 17 organisational fitbit accounts where made which can be found here. You will need to login with your budslab account https://docs.google.com/spreadsheets/d/1W4LGYT9Hwa3uXOt4RPhDFWgwUeWdTCBLWW8ZH98-NmA/edit#gid=1732236810 
 
-- Fitbits where factory reset, update to the latest firmware and then logged in with the above organisational ID
+- Ensure that each fitbit is pre-linked to the corresponding fitbit account so that once the participant logs into the fitbit account, the watch should be linked automatically
+
+- Fitbits were previously factory reset, update to the latest firmware and then logged in with the above organisational ID
 
 ## Recruiting Participants
 
@@ -82,11 +84,13 @@ Most importantly for now. Make sure that you have read the participant instructi
 ## Day Before Onboarding
 
 - Check that all fitbits and mbients are fully charged
+- Start logging data for mbients on the Metabase Application
+- Ensure that each fitbit watch is fitted with a mbient enclosed in the case with a cover
 - Print 15 copies of the IRB/Consent Form
 - Print 3 copies of the software installation sheet https://docs.google.com/document/d/1qR1KQnW4x6X-6v5I9j38Bpsa7GqHzheBEO6tLF3pwmA/edit
 - Print 3 copies of the participant instructions https://docs.google.com/document/d/1-x4oqS7GzFcfeqGDHe4McRBfb7pyhle_grSEpIXS4Ig/edit
-- print 1 copy of the onboarding checklist as a reference https://docs.google.com/document/d/19OTwJ9c9O3c_s0ysH2x9xfDqaSDS-eI4/edit?dls=true
-- print 1 copy of the checklist https://docs.google.com/spreadsheets/d/1KkVS78SjFPVSk1az89LRtwhUKyj5_S7mfX1hqMVIEnM/edit#gid=1386834576
+- Print 1 copy of the onboarding checklist as a reference https://docs.google.com/document/d/19OTwJ9c9O3c_s0ysH2x9xfDqaSDS-eI4/edit?dls=true
+- Print 1 copy of the checklist https://docs.google.com/spreadsheets/d/1KkVS78SjFPVSk1az89LRtwhUKyj5_S7mfX1hqMVIEnM/edit#gid=1386834576
 - Keep the fitbits powered off
 
 
@@ -99,9 +103,9 @@ Participants are onboarded in the following order
 1. They are given the app download sheet to download the apps. Be sure to let them know that they must allow access to all phone services (bluetooth, location, background use)
 2. First set up Yak/Steerpath app. Check that the data is flowing into Influx dashboard. Also check if the data flows when the app is running in the background. Inform the participant that Yak only works in the foreground. Meaning that if the screen is locked then no data is being collected. Also inform android users that they need to see the `y` in the top left hand corner of the screen which should appear every 10 seconds.
 3. Go to settings and ensure that Yak and Fitbit are not being battery optimised (Android) and allowed to run in background (iOS). Set iOS phone to never lock
-4. Tell participants to read the participant instruction form while you set up the fitbits for them. Open the fitbit app, login to the buidslab account, power on the fitbit, try sync to refresh. If you have 3 participants you will have to get them to do this themselves. Sometimes the fitbit will fail to find the device. In which case I recommend the debugging steps below
+4. Tell participants to read the participant instruction form while you set up the fitbits for them. Open the fitbit app, login to the budslab account, power on the fitbit, try sync to refresh. If you have 3 participants you will have to get them to do this themselves. Sometimes the fitbit will fail to find the device. In which case I recommend the debugging steps below
 5. Ask the participant to log a data point and let them know that the comfy button on the top is also a button. Tell them to give the data based on their own feelings, for example if someones talking quietly in the background and it's annoying you, click prefer quieter. Check if this comes into influx (will take about 20 seconds). Use this moment to explain that the `q` at the bottom left corner means that the data is stuck in the watch and needs to be synced to the phone. Also explain how the data merges with steerpath data to create an SDE4 data point. 
-5. Tell the the user to find the bot `cresh alerts` and push or type `/start`. This will kill the bot, unfortunately. You will need to 
+5. Tell the the participant to find the bot `cresh alerts` on telegram and push or type `/start`. This will kill the bot, unfortunately. You will need to 
 * ssh into the bot `ssh -i "influxDB_dataInjection.pem" ubuntu@ec2-54-169-153-174.ap-southeast-1.compute.amazonaws.com`, 
 * `cd` to the `telegram bot` folder
 * Go to https://api.telegram.org/bot937765244:AAFgithJzjk-M1ouKmE6z5T15znJSq47jB0/getUpdates?offset=0 and find the `user_id` not the `message id`
