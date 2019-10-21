@@ -110,7 +110,7 @@ Participants are onboarded in the following order
 * `cd` to the `telegram bot` folder
 * Go to https://api.telegram.org/bot937765244:AAFgithJzjk-M1ouKmE6z5T15znJSq47jB0/getUpdates?offset=0 and find the `user_id` not the `message id`
 * `nano chat_ids.csv` to modify and input the `chat_id` with the corresponding cresh
-* Restart the dead bot with python3.7 cron-telegram-bot.py
+* Restart the dead bot with `python3.7 telegram-bot.py`
 * push `ctr + a + d` to exit
 * tell the user to text their cresh id to the bot, eg `cresh11`. They should get a message in about 30 seconds with their status update.
 6.  Check the Yak data. Is it still coming in, in the background. If not, sort it out. If its not possible, then the user must have the yak app on when logging data
