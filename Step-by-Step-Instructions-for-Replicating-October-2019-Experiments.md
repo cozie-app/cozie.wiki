@@ -124,7 +124,10 @@ Every morning PJ would check the senSING dashboard to ensure that sensors where 
 
 Aside from that, I would deal with adhoc questions from the participants.
 
+## To prepare before Offboarding
 
+* Gift Vouchers
+* Form to acknowledge receiving the gift vouchers https://drive.google.com/file/d/1Z6Y7JQ9J9qFwv_kGEUBc2K-p-xo-oLbU/view?usp=sharing
 
 ## Offboarding
 
@@ -148,7 +151,7 @@ We recommend using a flexible polymer for the case, and a hard PLA polymer for t
 
 ### Configuring
 
-The metatracker was configured with the metabase app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo https://github.com/buds-lab/mbient-sensors/tree/master/metabase/processing
+The metatracker was configured with the metabase phone app from mbient. csv files can be automatically processed with the code in the `mbient` directory in this repo https://github.com/buds-lab/mbient-sensors/tree/master/metabase/processing
 
 It is important to check that the mbientInventory.csv in the repo is up to date with the latest experimental participants
 
