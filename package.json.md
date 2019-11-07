@@ -1,6 +1,6 @@
 For Versa 2
 
-```
+```json
 {
   "fitbit": {
     "appType": "clockface",
