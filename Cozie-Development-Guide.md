@@ -2,7 +2,7 @@
 
 https://www.youtube.com/playlist?list=PLkQs5WJXVHbiBDjmv-1tBYNUQOkmNCctA
 
-# Breakdown
+# Step By Step
 
 ## 1. Installation
 
