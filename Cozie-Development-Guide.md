@@ -71,4 +71,24 @@ https://www.youtube.com/watch?v=Ue8fATt4EHc&list=PLkQs5WJXVHbiBDjmv-1tBYNUQOkmNC
 
 ## 8 Sending Data to the Cloud
 
+This is done through an Amazon API Gateway. See https://github.com/buds-lab/cozie-gateway for the source AWS API Code.
+
+```javascript
+let url = `https://ay1bwnlt74.execute-api.us-east-1.amazonaws.com/test`
+fetch(url, {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json',
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(data) // data here is the cozie feedback data object
+      })
+      .then(res => {
+          console.log(JSON.stringify(res))
+      })
+      .catch(function(error) {
+          console.log('There has been a problem with your fetch operation: ', error.message);
+      });
+
+```
 https://www.youtube.com/watch?v=qsJHL0tsaBc&list=PLkQs5WJXVHbiBDjmv-1tBYNUQOkmNCctA&index=8
