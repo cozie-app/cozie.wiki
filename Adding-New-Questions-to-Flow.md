@@ -37,15 +37,12 @@ For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circ
     <image id="image" x="240" y="235" width="10" height="10" href="images/icons/light_clothes.png" load="sync" />
 ```
 
-Make sure that you shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
+Make sure that you change the: 
+* id of the `<circle>`
+* shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
 
 ## 5. Link to code `app>index.js`
-### 5.1 Add function to flow
-Find the line `const allFlows = [showThermal, showLight, showNoise, showIndoor, showInOffice, showMood ]`, should be around line145.
-
-Add show*nameOfYourFlow* to this array
-
-### 5.2 Add small Icons
+### 5.1 Add small Icons
 
 Find the line 
 ```
@@ -59,7 +56,7 @@ const smallIcons = [document.getElementById("small-thermal"),
 
 Add the id of the `<circle>` that you created in the Small Icon Step, in step 4
 
-## 5.3. Import new GUI
+### 5.2. Import new GUI
 
 Find the lines
 ```js
@@ -83,7 +80,7 @@ Afterwards append this to the subsequent line
 const allViews = [clockface, indoorOutdoor, inOffice, warmCold, brightDim, loudQuiet, happySad, clothing, thankyou, clockblock]
 ```
 
-## 5.4 Import Buttons
+### 5.3 Import Buttons
 
 Below that, import your buttons, it should look like this 
 
@@ -96,20 +93,7 @@ const prefer_quiet = document.getElementById("prefer_quiet");
 ```
  The id's are what you set when you used the `<use>` command when creating your .gui file in step 1
 
-## 5.5. Create a function that displays this view.
-
-It should have the same name that you set in step 5.1
-
-And it should look like this
-```js
-function showMood(){
-  allViews.map(v => v.style.display = "none") // set all other view to none
-  happySad.style.display = "inline" // display your view
-  currentView++ // itterate to what the current view is to move up the flow array
-}
-```
-
-## 5.6. Add buttons to buttons object
+### 5.4. Add buttons to buttons object
 
 Find lines
 
@@ -160,17 +144,7 @@ Open `settings>index.js` and find lines
 
 Add a further setting with the value related to the function set earlier.
 
-## 7.0 Edit Lambda Function `lambda_handler > test.py`
-Note: This can only be done by Budslab members that have access to the budslab AWS backend
-
-Add mapping lines, for example
-
-```python
-        if 'mood' in bodyData:
-            if bodyData['mood'] == 'neutral':
-                fields.update({'mood': 10})
-            elif bodyData['mood'] == 'sad':
-                fields.update({'mood': 9})
-            elif bodyData['mood'] == 'happy':
-                fields.update({'mood': 11})
+An import icon
+```
+import icon_met from '../resources/images/icons/met_exercising.png';
 ```
