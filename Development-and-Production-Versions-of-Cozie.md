@@ -8,3 +8,7 @@ There are two cozie apps. `cozie-dev` and `cozie`. They are for the beta version
 ### cozie
 
 `"appUUID": "512ce6c5-f633-4f7b-853c-891869f5e3d8"`
+
+### cozie-cherek
+
+`"appUUID": "91bf2673-d158-40a0-9e9f-605817aa1528"`
