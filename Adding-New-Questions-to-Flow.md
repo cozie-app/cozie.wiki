@@ -38,7 +38,7 @@ For both `index.gui`, and `index~300x300.gui` copy and paste an extra small circ
 ```
 
 Make sure that you change the: 
-* id of the `<circle>`
+* `id` of the `<circle>`
 * shift the `cx` value of `<circle>` up by 20, and the `x` value of the `<image>` by 20
 
 ## 5. Link to code `app>index.js`
