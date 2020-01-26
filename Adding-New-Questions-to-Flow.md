@@ -74,10 +74,12 @@ const clockblock = document.getElementById("clockblock");
 ```
 Add a line to import your svg based on the id you set when creating your .gui file, step 1
 
-Afterwards append this to the subsequent line
+Afterwards append this to the subsequent line before `clockface, thankyou, clockblock, svg_stop_survey`
 ```js
 //Useed to set all views to none when switching between screens
-const allViews = [clockface, indoorOutdoor, inOffice, warmCold, brightDim, loudQuiet, happySad, clothing, thankyou, clockblock]
+const allViews = [warmCold, brightDim, loudQuiet, indoorOutdoor, inOffice, 
+                            happySad, clothing, svg_air_vel, svg_met, svg_change,
+                            clockface, thankyou, clockblock, svg_stop_survey];
 ```
 
 ### 5.3 Import Buttons
