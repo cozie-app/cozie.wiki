@@ -1,1 +1,1 @@
-Welcome to the fitbit-hotorcold-app wiki!
+Wiki home
