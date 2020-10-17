@@ -1,3 +1,12 @@
+1. Flow can be changed by creating a flow.json in  `resources/flows/`. Use `main-flow.json` as a template
+2. The new flow must be imported in `app/index.js`, and `settings/index.jsx`
+3. `settings/index.jsx` will also need to be modified to get new icons
+4. Note that if you don't want the user to modify the flow, you can prevent this by deleting `<Section>` that allows users to select a flow
+
+
+***
+## Depreciated version for old cozie versions
+
 Difficulty Level: Medium
 
 Time Required: 1-2 hours
